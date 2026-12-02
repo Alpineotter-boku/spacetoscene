@@ -348,9 +348,9 @@ figcaption b { color: var(--ink); font-weight: 650; }
 .bar-label b { font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; margin-right: 8px; }
 .bar-row.before .bar-label b { color: var(--ink-3); }
 .bar-row.after .bar-label b { color: var(--accent); }
-.bar { height: 14px; background: var(--line-soft); }
-.bar i { display: block; height: 100%; background: #bdbdbd; }
-.bar-row.after .bar i { background: var(--accent); min-width: 10px; }
+.tbar { height: 14px; background: var(--line-soft); }
+.tbar i { display: block; height: 100%; background: #bdbdbd; }
+.bar-row.after .tbar i { background: var(--accent); min-width: 10px; }
 .bar-val { font-weight: 650; text-align: right; }
 .bar-row.after .bar-val { color: var(--accent); }
 
@@ -389,6 +389,23 @@ figcaption b { color: var(--ink); font-weight: 650; }
 .sites a { margin-top: auto; font-size: 13px; font-weight: 650; color: var(--accent); }
 .sites a:hover { text-decoration: underline; }
 
+/* 3D 조작 안내 */
+.guide { padding: 18px 0 6px; border-bottom: 1px solid var(--line); }
+.guide-title { margin: 0 0 14px; font-size: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.guide-title .en { color: var(--ink-3); font-size: 16px; }
+.guide-note { margin-left: auto; font-size: 12px; color: var(--accent); }
+.guide-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 28px; }
+.guide dl { margin: 0 0 12px; }
+.guide dt { font-size: 12.5px; font-weight: 700; padding-bottom: 6px; border-bottom: 1px solid var(--ink); margin-bottom: 4px; }
+.guide dt em { font-family: var(--serif); font-weight: 400; color: var(--ink-3); font-size: 14px; margin-left: 4px; }
+.guide dl div { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line-soft); font-size: 12.5px; }
+.guide dd { margin: 0; }
+.guide dd:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.guide dd:last-child { color: var(--ink-2); text-align: right; }
+kbd {
+  display: inline-block; min-width: 22px; padding: 1px 6px; margin: 0 1px; border: 1px solid var(--line); border-bottom-width: 2px;
+  border-radius: 4px; background: #fff; font: 600 11px/1.6 var(--sans); text-align: center; color: var(--ink);
+}
 /* Responsive */
 @media (max-width: 1000px) {
   .nav { gap: 14px; font-size: 12px; }
@@ -404,7 +421,7 @@ figcaption b { color: var(--ink); font-weight: 650; }
   .ba-row { grid-template-columns: 1fr 1fr; }
   .ba-head, .bars { grid-column: span 2; }
   .proto-main { grid-row: auto; }
-  .impact, .collab-grid { grid-template-columns: 1fr 1fr; }
+  .impact, .collab-grid, .guide-grid { grid-template-columns: 1fr 1fr; }
   .collab-cta { grid-column: span 2; }
   .press-list li { grid-template-columns: 96px 130px 1fr auto; }
   .press-feature { grid-template-columns: 1fr; gap: 16px; }
@@ -416,7 +433,8 @@ figcaption b { color: var(--ink); font-weight: 650; }
   :root { --gutter: 16px; }
   .hero { padding-top: 40px; }
   .lead { font-size: 17px; }
-  .how, .steps.three, .ba-row, .bar-row, .sites { grid-template-columns: 1fr; }
+  .how, .steps.three, .ba-row, .bar-row, .sites, .guide-grid { grid-template-columns: 1fr; }
+  .guide-note { margin-left: 0; width: 100%; }
   .ba-head, .bars, .splat.wide { grid-column: auto; }
   .bar-row { gap: 6px; }
   .bar-val { text-align: left; }
@@ -439,4 +457,10 @@ figcaption b { color: var(--ink); font-weight: 650; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reel-stage img, .tod-stage img, .card .thumb img { transition: none; }
+}
+
+/* 터치 기기: 마우스·키보드 안내는 숨기고 터치 안내만 */
+@media (hover: none) and (pointer: coarse) {
+  .guide dl:not(.touch), .guide-note { display: none; }
+  .guide-grid { grid-template-columns: 1fr; }
 }
