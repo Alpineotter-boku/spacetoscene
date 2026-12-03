@@ -9,6 +9,7 @@
 - `main`에 반영되면 약 1분 뒤 사이트 갱신. 사용자가 "올려줘"라고 하기 전에는 `main`에 push하지 않는다.
 - **CSS/JS를 고치면 index.html의 `style.css?v=...`, `main.js?v=...` 버전 문자열을 반드시 올린다** (캐시 때문에 옛 화면이 보이는 문제가 있었음). 현재: `v=20261202b`.
 - 공개 연락처: filmbybok@naver.com
+- 방문 통계: GoatCounter 계정 `bokuboku` → https://bokuboku.goatcounter.com (스크립트는 index.html `</head>` 바로 앞 한 줄)
 
 ## 디자인 규칙
 - 글꼴: Pretendard(jsdelivr), 영문 강조는 Instrument Serif italic(Google Fonts).
