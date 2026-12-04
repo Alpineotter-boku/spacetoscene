@@ -394,6 +394,47 @@ figcaption b { color: var(--ink); font-weight: 650; }
 .guide b { color: var(--ink); margin-right: 10px; }
 .guide-note { margin-left: 12px; font-size: 12px; color: var(--accent); }
 .guide-touch { display: none; }
+
+/* 헤더 로고 */
+.subbar { align-items: center; }
+.subbar .logos { display: flex; align-items: center; gap: 18px; }
+.subbar .logos img { display: block; width: auto; }
+.subbar .logos img[height="20"] { height: 24px; }
+.subbar .logos img + img { padding-left: 18px; border-left: 1px solid var(--line); }
+
+/* 서비스 */
+.svc { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 64px; }
+.svc-card { border-top: 1px solid var(--ink); padding-top: 20px; }
+.svc-card > p:not(.kicker) { font-size: 14px; color: var(--ink-2); line-height: 1.8; margin: 10px 0 0; }
+.svc-card b { color: var(--ink); }
+.svc-img { position: relative; margin: 0 0 18px; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bg-soft); }
+.svc-img > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.svc-img.archive { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; }
+.svc-tag { position: absolute; left: 10px; bottom: 10px; padding: 4px 9px; background: rgba(17,17,17,.78); color: #fff; font-size: 11px; font-weight: 600; letter-spacing: .02em; }
+.svc-tag.dev { background: var(--accent); }
+
+/* 이점 */
+.benefit .group-head { margin-top: 0; }
+.benefit .merits + .group-head { margin-top: 56px; }
+.merits.three { grid-template-columns: repeat(3, 1fr); }
+.visits { margin: 6px 0 28px; }
+.visit-row { display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line-soft); }
+.visit-label { font-size: 13px; color: var(--ink-2); }
+.visit-label b { color: var(--ink); margin-right: 6px; }
+.visit-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.visit-steps li { position: relative; padding: 9px 10px; font-size: 12.5px; font-weight: 600; text-align: center; }
+.visit-steps .go { background: #111; color: #fff; }
+.visit-steps .vr { background: #e6eef6; color: var(--accent); border: 1px dashed var(--accent); }
+.visits .note { margin: 10px 0 0; font-size: 12px; color: var(--ink-2); }
+.dot { display: inline-block; width: 10px; height: 10px; margin-right: 4px; vertical-align: -1px; }
+.dot.go { background: #111; }
+.dot.vr { background: #e6eef6; border: 1px dashed var(--accent); }
+
+/* 사사 문구 */
+.ack { padding-top: 26px; padding-bottom: 6px; border-top: 1px solid var(--line); }
+.ack p { margin: 0 0 6px; font-size: 11.5px; line-height: 1.7; color: var(--ink-2); max-width: 980px; }
+.ack p.ack-en { color: var(--ink-3); }
+
 @media (hover: none) and (pointer: coarse) {
   .guide-pc { display: none; }
   .guide-touch { display: inline; }
@@ -405,7 +446,7 @@ kbd {
 /* Responsive */
 @media (max-width: 1000px) {
   .nav { gap: 14px; font-size: 12px; }
-  .subbar .tags { display: none; }
+  .subbar .tags:not(.logos) { display: none; }
 }
 @media (max-width: 900px) {
   .steps, .merits, .pipeline, .stages { grid-template-columns: 1fr 1fr; }
@@ -448,6 +489,12 @@ kbd {
   .reel-play { font-size: 14px; padding: 12px 18px; }
   .cv div { grid-template-columns: 1fr; gap: 2px; }
   .site-footer { flex-direction: column; }
+  .svc, .merits.three, .visit-row { grid-template-columns: 1fr; }
+  .visit-row { gap: 8px; }
+  .visit-steps { grid-template-columns: 1fr 1fr; }
+  .subbar { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .subbar .logos img[height="30"] { height: 24px; }
+  .subbar .logos img[height="20"] { height: 19px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
