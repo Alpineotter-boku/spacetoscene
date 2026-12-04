@@ -30,7 +30,7 @@
 6. `#gallery` 3D 장면 8개 카드 (클릭해서 로드)
 7. `#previz` 사전시각화
 8. `#projects` 실험: Time(카페 시간대 슬라이더) / Weather / Light(사진 같은 렌더, 비교 슬라이더 `#lightCmp`) / Look
-9. `#collaborate`, `#about`(석사과정 연구원 / Researcher (Master's course)), 사사 문구 `.ack`(KIAT RS-2025-02304167), 푸터
+9. `#collaborate`, `#about`(석사과정 연구원 / Researcher (Master's course)), 사사 문구 `.ack`(KIAT RS-2025-02304167, NRF RS-2026-25606058), 푸터
 
 ## main.js
 1. Hero 라이브 캐러셀 (`show(n)`, `mount()`)
