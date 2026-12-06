@@ -1,3 +1,10 @@
+// 3D 뷰어 iframe: 다 불러온 뒤 서서히 보이게 (load가 안 와도 4초 뒤엔 보이게)
+function reveal(f) {
+  const on = () => f.classList.add('ready');
+  f.addEventListener('load', on, { once: true });
+  setTimeout(on, 4000);
+}
+
 // 히어로: 3D로 기록한 장소를 바로 체험 — 좌우 화살표 · 점 · 키보드
 // 처음에는 포스터만 보이고, "3D 공간으로 들어가기"를 누르면 superspl.at 뷰어를 띄운다.
 // 한 번 들어간 뒤에는 좌우로 넘길 때마다 다음 장소의 3D 뷰어로 바로 바뀐다.
@@ -20,17 +27,22 @@
     f.title = `${d.n} — 3D Gaussian Splatting`;
     f.allow = 'fullscreen; xr-spatial-tracking';
     f.allowFullscreen = true;
+    reveal(f);
     view.replaceChildren(f);
     view.classList.add('live');
   }
   function show(n) {
     i = (n + dots.length) % dots.length;
     const d = dots[i].dataset;
-    dots.forEach((b, k) => b.setAttribute('aria-selected', String(k === i)));
-    cap.innerHTML = `<b>${pad(i + 1)} / ${pad(dots.length)}</b>${d.n} <em>${d.e}</em>`;
-    open.href = url(d.id);
-    view.style.setProperty('--poster', `url(${d.poster})`);
-    if (live) mount();
+    const apply = () => {
+      dots.forEach((b, k) => b.setAttribute('aria-selected', String(k === i)));
+      cap.innerHTML = `<b>${pad(i + 1)} / ${pad(dots.length)}</b>${d.n} <em>${d.e}</em>`;
+      open.href = url(d.id);
+      view.style.setProperty('--poster', `url(${d.poster})`);
+    };
+    if (live) { apply(); mount(); }
+    else if (document.startViewTransition) document.startViewTransition(apply); // 포스터만 부드럽게 교차 전환
+    else apply();
   }
   play.addEventListener('click', () => { live = true; mount(); });
   root.querySelector('.reel-btn.prev').addEventListener('click', () => show(i - 1));
@@ -75,6 +87,7 @@ document.querySelectorAll('.embed[data-src]').forEach(box => {
     f.title = box.closest('.splat').querySelector('h3').textContent;
     f.allow = 'fullscreen; xr-spatial-tracking';
     f.allowFullscreen = true;
+    reveal(f);
     box.replaceChildren(f);
     box.classList.add('loaded');
   });
