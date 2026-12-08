@@ -7,7 +7,7 @@
 - GitHub Pages: 저장소 `Alpineotter-boku/spacetoscene`, `main` 브랜치 루트 → https://alpineotter-boku.github.io/spacetoscene/
 - 빌드 과정 없음. `index.html`, `style.css`, `main.js`, `assets/` 가 전부.
 - `main`에 반영되면 약 1분 뒤 사이트 갱신. 사용자가 "올려줘"라고 하기 전에는 `main`에 push하지 않는다.
-- **CSS/JS를 고치면 index.html의 `style.css?v=...`, `main.js?v=...` 버전 문자열을 반드시 올린다** (캐시 때문에 옛 화면이 보이는 문제가 있었음). 현재: `v=20261208a`.
+- **CSS/JS를 고치면 index.html의 `style.css?v=...`, `main.js?v=...` 버전 문자열을 반드시 올린다** (캐시 때문에 옛 화면이 보이는 문제가 있었음). 현재: `v=20261208b`.
 - 공개 연락처: filmbybok@naver.com
 - 방문 통계: GoatCounter 계정 `bokuboku` → https://bokuboku.goatcounter.com (스크립트는 index.html `</head>` 바로 앞 한 줄)
 - 검색엔진 차단 중: index.html `<meta name="robots" content="noindex, nofollow">` — 정식 공개할 때 이 줄을 지운다.
@@ -25,7 +25,7 @@
    - 캐러셀 8개 장면 (id / 포스터): stage `b2db1517` hero_stage · 은행나무 `3c4333c9` hero_ginkgo · 강남 `bff831ad` hero_gangnam · 광화문광장 `0014cffc` hero_gwanghwamun · FAB LAB `2bc0f210` hero_fablab · lake `68c54cbc` splat_lake · 서강대 `2240924a` splat_sogang · playground `e792ba72` splat_playground
 3. `#method` 공간에서 장면까지: 3단계 기록 / 변환 / 장면 설계 (SVG)
    - `#services` 무엇을 제공하나: 로케이션 아카이브 / 프리비즈(개발 중) 카드 + 이점(제작팀: 현장 방문 비교 `.visits` + A–D, 공간 제공자: A–C)
-4. `#gs` 기술: 한 줄 요약 → 바로 한국어 쇼츠 영상 2개 → 3단계 원리 그림 → 비유 → 3DGS/4DGS 카드 → 활용 사례(iMBC 이수만 4DGS 기사가 대표, 그 아래 썸네일 목록: A2O NEON MV, Superman 등) → 관련 사이트(SuperSplat, 4DV.ai, World Labs)
+4. `#gs` 기술: 한 줄 요약 → 바로 한국어 쇼츠 영상 2개 → 3단계 원리 그림 → 비유 → 3DGS/4DGS 카드 → 활용 사례(썸네일 목록만, 대표 이미지 없음: miki MV, A2O NEON MV, iMBC 기사, Superman 등) → 관련 사이트(SuperSplat, 4DV.ai, World Labs)
 5. `#why` Before & After: 시점 / 앵글 / 시간(3D 모델링 수 일~수 주 vs 촬영 3–4분 + 변환 4–6시간, 20–30석 실내 카페 기준) + 장점·비교표
 6. `#gallery` 3D 장면 8개 카드 (클릭해서 로드)
 7. `#previz` 사전시각화
