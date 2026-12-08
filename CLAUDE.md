@@ -7,7 +7,7 @@
 - GitHub Pages: 저장소 `Alpineotter-boku/spacetoscene`, `main` 브랜치 루트 → https://alpineotter-boku.github.io/spacetoscene/
 - 빌드 과정 없음. `index.html`, `style.css`, `main.js`, `assets/` 가 전부.
 - `main`에 반영되면 약 1분 뒤 사이트 갱신. 사용자가 "올려줘"라고 하기 전에는 `main`에 push하지 않는다.
-- **CSS/JS를 고치면 index.html의 `style.css?v=...`, `main.js?v=...` 버전 문자열을 반드시 올린다** (캐시 때문에 옛 화면이 보이는 문제가 있었음). 현재: `v=20261208b`.
+- **CSS/JS를 고치면 index.html의 `style.css?v=...`, `main.js?v=...` 버전 문자열을 반드시 올린다** (캐시 때문에 옛 화면이 보이는 문제가 있었음). 현재: `v=20261208c`.
 - 공개 연락처: filmbybok@naver.com
 - 방문 통계: GoatCounter 계정 `bokuboku` → https://bokuboku.goatcounter.com (스크립트는 index.html `</head>` 바로 앞 한 줄)
 - 검색엔진 차단 중: index.html `<meta name="robots" content="noindex, nofollow">` — 정식 공개할 때 이 줄을 지운다.
@@ -29,14 +29,11 @@
 5. `#why` Before & After: 시점 / 앵글 / 시간(3D 모델링 수 일~수 주 vs 촬영 3–4분 + 변환 4–6시간, 20–30석 실내 카페 기준) + 장점·비교표
 6. `#gallery` 3D 장면 8개 카드 (클릭해서 로드)
 7. `#previz` 사전시각화
-8. `#projects` 실험: Time(카페 시간대 슬라이더) / Weather / Light(사진 같은 렌더, 비교 슬라이더 `#lightCmp`) / Look
-9. `#collaborate`, `#about`(석사과정 연구원 / Researcher (Master's course)), 사사 문구 `.ack`(KIAT RS-2025-02304167, NRF RS-2026-25606058), 푸터
+8. `#collaborate`, `#about`(석사과정 연구원 / Researcher (Master's course)), 사사 문구 `.ack`(KIAT RS-2025-02304167, NRF RS-2026-25606058), 푸터
 
 ## main.js
 1. Hero 라이브 캐러셀 (`show(n)`, `mount()`)
-2. Light 비교 슬라이더 (`--x` 변수)
-3. 카페 시간대 슬라이더
-4. 갤러리 클릭 로드
+2. 갤러리 클릭 로드
 
 ## 참고 / 남은 고민
 - 미사용 이미지: ginkgo_base, ginkgo_melo, stage_before, stage_delight, splat_closeup (삭제 가능).

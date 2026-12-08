@@ -57,28 +57,6 @@ function reveal(f) {
   dots.forEach(b => { const im = new Image(); im.src = b.dataset.poster; });
 })();
 
-// 빛 실험 — 전후 비교 슬라이더
-(function () {
-  const box = document.getElementById('lightCmp');
-  if (!box) return;
-  const input = box.querySelector('input');
-  input.addEventListener('input', () => box.style.setProperty('--x', input.value + '%'));
-})();
-
-// 카페 마당의 하루 — 시간대 슬라이더
-(function () {
-  const range = document.getElementById('todRange');
-  if (!range) return;
-  const imgs = document.querySelectorAll('#tod .tod-stage img');
-  const label = document.getElementById('todLabel');
-  const names = [['새벽·아침', 'Dawn'], ['오전', 'Morning'], ['한낮', 'Noon'], ['해질녘', 'Sunset'], ['초저녁', 'Dusk'], ['한밤', 'Night']];
-  range.addEventListener('input', () => {
-    const n = +range.value;
-    imgs.forEach((im, k) => im.classList.toggle('on', k === n));
-    label.innerHTML = `${names[n][0]} <span>${names[n][1]}</span>`;
-  });
-})();
-
 // Splat Gallery — 클릭하면 superspl.at 뷰어를 불러온다 (6개를 한 번에 띄우지 않도록)
 document.querySelectorAll('.embed[data-src]').forEach(box => {
   box.querySelector('button').addEventListener('click', () => {

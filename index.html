@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="style.css?v=20261208b">
+<link rel="stylesheet" href="style.css?v=20261208c">
 <script data-goatcounter="https://bokuboku.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -726,118 +726,6 @@
     </div>
   </section>
 
-  <!-- EXPERIMENTS -->
-  <section class="section wrap" id="projects">
-    <p class="eyebrow">Experiments</p>
-    <h2>진행 중인 실험 <span class="en">Ongoing experiments</span></h2>
-    <p class="section-desc">같은 장소를 두고, 장면을 이루는 요소를 하나씩 바꿔 봅니다.</p>
-
-    <div class="group">
-      <div class="group-head"><span><i>01</i>시간 <em>Time</em></span><span class="count">Unity · VR</span></div>
-      <article class="feature">
-        <div class="tod" id="tod">
-          <div class="tod-stage">
-            <img src="assets/cafe_1.jpg" alt="카페 마당, 새벽·아침" class="on">
-            <img src="assets/cafe_2.jpg" alt="카페 마당, 오전">
-            <img src="assets/cafe_3.jpg" alt="카페 마당, 한낮">
-            <img src="assets/cafe_4.jpg" alt="카페 마당, 해질녘">
-            <img src="assets/cafe_5.jpg" alt="카페 마당, 초저녁">
-            <img src="assets/cafe_6.jpg" alt="카페 마당, 한밤">
-          </div>
-          <label class="tod-control">
-            <span class="tod-label" id="todLabel">새벽·아침 <span>Dawn</span></span>
-            <input type="range" min="0" max="5" value="0" step="1" id="todRange" aria-label="시간대">
-            <span class="tod-ticks"><span>새벽</span><span>오전</span><span>한낮</span><span>해질녘</span><span>초저녁</span><span>한밤</span></span>
-          </label>
-        </div>
-        <div class="feature-text">
-          <p class="kicker">VR · Time of Day</p>
-          <h3>카페 마당의 하루 <em>A Day in the Yard</em></h3>
-          <p>한 번 촬영한 카페 마당을 새벽부터 한밤까지 VR로 걸어 봅니다. 슬라이더를 움직이면 같은 공간의 시간대가 바뀝니다.
-             시간대별로 빛을 미리 계산해 둔 방식(<span class="en">baked</span>)과, 해·달의 위치에 맞춰 빛과 그림자를 바로 계산하는 방식(<span class="en">real-time</span>)을 비교합니다.</p>
-          <p class="meta">Unity 6 · URP · OpenXR · UnitySplats · Rain / Snow / Wind</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="group">
-      <div class="group-head"><span><i>02</i>날씨 <em>Weather</em></span><span class="count">Unity · VR</span></div>
-      <div class="cards three">
-        <article class="card">
-          <div class="thumb"><img src="assets/weather_rain.jpg" alt="비 내리는 카페 마당" loading="lazy"></div>
-          <p class="kicker">Rain</p>
-          <h3>비</h3>
-          <p>이슬비에서 폭우까지. 젖은 처마와 바닥이 장면의 결을 바꿉니다.</p>
-        </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/weather_snow.jpg" alt="눈 내리는 카페 마당" loading="lazy"></div>
-          <p class="kicker">Snow</p>
-          <h3>눈</h3>
-          <p>눈이 쌓이고, 걸어간 자리에는 발자국이 남습니다.</p>
-        </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/weather_fog.jpg" alt="안개 낀 카페 마당" loading="lazy"></div>
-          <p class="kicker">Fog</p>
-          <h3>안개</h3>
-          <p>먼 곳을 지우면 공간의 깊이가 줄고, 장면은 가까운 것들로 좁혀집니다.</p>
-        </article>
-      </div>
-    </div>
-
-    <div class="group">
-      <div class="group-head"><span><i>03</i>빛 <em>Light</em></span><span class="count">Seoul Forest · Outdoor Stage</span></div>
-      <article class="feature">
-        <div>
-          <div class="compare-slider" id="lightCmp" style="--x:50%">
-            <img src="assets/light_overcast.jpg" alt="그림자를 걷어낸 서울숲 야외무대 (흐린 날 같은 빛)">
-            <div class="cs-top"><img src="assets/light_sun.jpg" alt="촬영 당시 햇빛 그대로의 서울숲 야외무대"></div>
-            <span class="cs-line" aria-hidden="true"></span>
-            <span class="cs-tag l">촬영 당시 햇빛 <em>As shot</em></span>
-            <span class="cs-tag r">그림자를 걷어낸 상태 <em>Delit</em></span>
-            <input type="range" min="0" max="100" value="50" aria-label="전후 비교 위치">
-          </div>
-          <p class="cs-hint">← 가운데 선을 좌우로 끌어 비교해 보세요 →</p>
-        </div>
-        <div class="feature-text">
-          <p class="kicker">Delight · Relight</p>
-          <h3>찍힌 햇빛을 걷어내기 <em>Delighting</em></h3>
-          <p>3D로 기록한 공간에는 촬영한 날의 햇빛과 그림자가 그대로 찍혀 있습니다. 그림자를 보고 촬영 당시 해의 방향(고도 약 33°)을 찾아내
-             바닥과 벤치에 드리운 그늘을 지우면, 흐린 날처럼 빛이 고른 ‘바탕’이 됩니다.</p>
-          <p>이 바탕 위에 원하는 시간의 해나 달을 다시 놓고 그림자를 새로 드리우면, 한 번의 촬영으로 아침·한낮·해질녘 장면을 모두 만들 수 있습니다.</p>
-          <p class="meta">약 480만 개의 가우시안 · 하늘 영역 제거 후 엔진 하늘로 교체 · 실시간 그림자</p>
-        </div>
-      </article>
-      <div class="cards light-pair">
-        <figure class="card">
-          <div class="thumb"><img src="assets/light_sun2.jpg" alt="관람석 벤치, 촬영 당시 햇빛과 그림자" loading="lazy"></div>
-          <figcaption><b>As shot</b> 촬영 당시 — 벤치마다 짙은 그림자</figcaption>
-        </figure>
-        <figure class="card">
-          <div class="thumb"><img src="assets/light_overcast2.jpg" alt="관람석 벤치, 그림자를 걷어낸 상태" loading="lazy"></div>
-          <figcaption><b>Delit</b> 그림자를 걷어낸 뒤 — 빛을 새로 설계할 준비</figcaption>
-        </figure>
-      </div>
-    </div>
-
-    <div class="group">
-      <div class="group-head"><span><i>04</i>룩 <em>Look</em></span><span class="count">Seoul Forest Ginkgo</span></div>
-      <div class="cards">
-        <article class="card">
-          <div class="thumb"><img src="assets/ginkgo_wuxia.jpg" alt="은행나무 숲 무협 룩" loading="lazy"></div>
-          <p class="kicker">Cinematic Look</p>
-          <h3>은행나무 숲, 장르의 빛 <em>Genre Looks</em></h3>
-          <p>같은 숲의 빛과 색을 장르에 맞춰 다시 구성합니다. 무협의 황금빛 역광, 멜로의 부드러운 빛, 달빛 아래의 반딧불.</p>
-        </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/ginkgo_moonlit.jpg" alt="은행나무 숲 달빛 룩" loading="lazy"></div>
-          <p class="kicker">Night · Particles</p>
-          <h3>달빛 로맨스 <em>Moonlit</em></h3>
-          <p>낮에 촬영한 숲을 밤으로 옮깁니다. 달빛 그림자를 만들고, 공간에 떠 있는 빛 입자로 분위기를 더합니다.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <!-- COLLABORATE -->
   <section class="section wrap collab" id="collaborate">
     <p class="eyebrow">Call for Collaborators</p>
@@ -900,6 +788,6 @@
   <span>© 2026 Hyungbok Lee · <a href="mailto:filmbybok@naver.com">filmbybok@naver.com</a></span>
 </footer>
 
-<script src="main.js?v=20261208b"></script>
+<script src="main.js?v=20261208c"></script>
 </body>
 </html>
