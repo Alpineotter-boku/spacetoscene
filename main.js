@@ -56,17 +56,3 @@ function reveal(f) {
   // 포스터 미리 불러오기 (넘길 때 깜빡임 방지)
   dots.forEach(b => { const im = new Image(); im.src = b.dataset.poster; });
 })();
-
-// Splat Gallery — 클릭하면 superspl.at 뷰어를 불러온다 (6개를 한 번에 띄우지 않도록)
-document.querySelectorAll('.embed[data-src]').forEach(box => {
-  box.querySelector('button').addEventListener('click', () => {
-    const f = document.createElement('iframe');
-    f.src = box.dataset.src;
-    f.title = box.closest('.splat').querySelector('h3').textContent;
-    f.allow = 'fullscreen; xr-spatial-tracking';
-    f.allowFullscreen = true;
-    reveal(f);
-    box.replaceChildren(f);
-    box.classList.add('loaded');
-  });
-});
